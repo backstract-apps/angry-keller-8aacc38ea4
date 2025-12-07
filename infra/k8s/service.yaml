@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: angry-keller-8aacc38ea4-srv
+spec:
+  selector:
+    app: angry-keller-8aacc38ea4
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
